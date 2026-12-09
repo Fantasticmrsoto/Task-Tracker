@@ -1,7 +1,5 @@
 # Task Tracker CLI (Go)
 
-Solución al proyecto [Task Tracker](https://roadmap.sh/projects/task-tracker) de roadmap.sh.
-
 Aplicación de línea de comandos para registrar y administrar tareas. Guarda las tareas en `tasks.json` dentro del directorio actual (lo crea si no existe). Solo usa la biblioteca estándar de Go.
 
 ## Requisitos
