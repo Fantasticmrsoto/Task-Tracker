@@ -26,8 +26,6 @@ const (
 	StatusDone       = "realizada"
 )
 
-// normalizeStatus convierte los nombres antiguos (en inglés) y algunas
-// variantes a los estados en español. Devuelve "" si no es válido.
 func normalizeStatus(s string) string {
 	switch strings.ToLower(strings.TrimSpace(s)) {
 	case "pendiente", "pendientes", "pending", "todo":
@@ -298,8 +296,6 @@ func loadTasks() ([]Task, error) {
 	return tasks, nil
 }
 
-// validateTasks revisa los datos leídos del archivo (por si se editó a mano)
-// y convierte estados antiguos en inglés a los nombres en español.
 func validateTasks(tasks []Task) error {
 	seen := make(map[int]bool, len(tasks))
 	for i := range tasks {
