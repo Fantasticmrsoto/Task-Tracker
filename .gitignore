@@ -1,0 +1,14 @@
+# Binarios compilados
+task-cli
+task-cli.exe
+*.exe
+
+# Datos locales de las tareas
+tasks.json
+.tasks-*.json
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
